@@ -1,0 +1,37 @@
+# Rust build artifacts
+/target/
+/**/target/
+**/*.rs.bk
+
+# Rust Cargo lock files
+Cargo.lock
+
+# IDE files
+*.idea/
+*.vscode/
+*.sublime-workspace
+*.sublime-project
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Executables
+**/*.exe
+**/*.dll
+**/*.pdb
+**/*.so
+**/*.dylib
+
+# Temporary files
+*.log
+*.tmp
+*.temp
+
+# Client specific
+/client/target/
+/client/Cargo.lock
+
+# Server specific
+/server/target/
+/server/Cargo.lock
